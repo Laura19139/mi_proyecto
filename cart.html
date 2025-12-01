@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito | Inter Shopping</title>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">Inter Shopping</div>
+
+        <div class="search">
+            <input type="text" placeholder="Buscar productos...">
+        </div>
+
+        <nav id="nav-menu">
+            <a href="./index.html">Inicio</a>
+            <a href="./products.html">Productos</a>
+            <a href="./contact-us.html">Nosotros</a>
+            <a href="./login.html">Iniciar Sesión</a>
+            <a href="./register.html">Crear Cuenta</a>
+
+            <a href="./cart.html" class="cart-btn">🛒 Carrito</a>
+        </nav>
+
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+
+    <section class="cart">
+        <h2>Tu compra es 100% segura</h2>
+
+        <div class="cart-container">
+            <div class="cart-items">
+                <div class="progress">
+                    <span class="active">🛒</span>
+                    <span>👤</span>
+                    <span>🚚</span>
+                    <span>💲</span>
+                </div>
+
+                <div class="item">
+                    <img src="./images/productos/producto1.jpg" alt="Lavaloza EKONO">
+                    <div class="item-info">
+                        <p><strong>Producto:</strong> Lavaloza EKONO líquido aroma a limón (500 ml)</p>
+                        <p class="price">$2.590</p>
+                        <div class="quantity">
+                            <button>-</button>
+                            <input type="text" value="1 und">
+                            <button>+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <img src="./images/productos/producto3.png" alt="Suavitel">
+                    <div class="item-info">
+                        <p><strong>Producto:</strong> Suavizante SUAVITEL cuidado superior fresca primavera (4800 ml)
+                        </p>
+                        <p class="price">$42.000</p>
+                        <div class="quantity">
+                            <button>-</button>
+                            <input type="text" value="1 und">
+                            <button>+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bonus">
+                    <img src="./images/productos/producto5.jpg" alt="Rindex">
+                    <div>
+                        <h4>Incluye en la compra</h4>
+                        <p><strong>Detergente en polvo RINDEX 2 en 1 flores para mis amores (2000g)</strong></p>
+                        <p>$22.100 - 1 und</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <div class="discount-box">
+                    <input type="text" placeholder="Ingresa el cupón de descuento">
+                    <button>Aplicar</button>
+                </div>
+
+                <div class="invoice-box">
+                    <p>🧾 Recibe tu factura electrónica</p>
+                    <input type="email" placeholder="Ingresando aquí">
+                </div>
+
+                <div class="totals">
+                    <p>Subtotal: <span>$44.590</span></p>
+                    <p>Descuento en productos: <span>$0</span></p>
+                    <p class="total">Total: <span>$44.590</span></p>
+                </div>
+
+                <button class="pay-btn">Ir a pagar / Total $44.590</button>
+                <button class="continue-btn">Seguir comprando</button>
+                <a href="#" class="empty-cart">Vaciar carrito</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="./js/general.js"></script>
+</body>
+
+</html>
